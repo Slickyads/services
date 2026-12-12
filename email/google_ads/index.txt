@@ -39,6 +39,6 @@ Asim Ahmed
 Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-{{sender_email}}
+slicky.media (https://www.slicky.media/?utm_medium=email&utm_source=slickymedia&utm_campaign=google_ads&utm_content=signature)
 
 If you'd prefer not to receive further emails from us, just reply and let us know.
