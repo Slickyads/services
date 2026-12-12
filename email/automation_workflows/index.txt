@@ -1,14 +1,14 @@
 Automation Workflows — Slicky Media
-
-Eliminate manual copy-pasting between ad leads, WhatsApp, CRM, and invoices.
-
-Slicky Media (https://www.slicky.media/services/automation/)
-
-Automation Workflows
+Subject options:
+1. Automating {{ business_name }}'s lead follow-up & CRM ops
+2. Stop manual lead entry at {{ business_name }}
+Preheader: Connect WhatsApp, forms, CRM, and reporting into one automated pipeline.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
+
+I'm Asim, Founder at Slicky Media.
 
 Every hour your sales or ops team spends copying leads from ads into spreadsheets, chasing WhatsApp replies, or updating CRM statuses is pipeline lost.
 
@@ -35,9 +35,9 @@ https://www.slicky.media/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

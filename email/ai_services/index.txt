@@ -1,16 +1,14 @@
 AI Services & LLM Engines — Slicky Media
-
-Custom AI agents & LLM workflows integrated directly with WhatsApp, your website, and CRM.
-
-Slicky Media (https://www.slicky.media/services/ai-services/)
-
-AI Services & LLM Engines
+Subject options:
+1. Custom AI lead agents & LLM workflows for {{ business_name }}
+2. Qualify & book {{ business_name }} leads 24/7 with AI
+Preheader: Production-ready AI agents & LLM engines integrated into WhatsApp and your CRM.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media in Dubai.
+I'm Asim, Founder at Slicky Media in Dubai.
 
 Most businesses lose warm inquiries because no one replies in the first 5 minutes. We engineer custom AI agents and LLM engines for {{ business_name }} that qualify leads, answer bilingual Arabic & English questions, and book appointments directly into your calendar.
 
@@ -35,9 +33,9 @@ https://www.slicky.media/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

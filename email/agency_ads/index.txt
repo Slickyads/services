@@ -1,16 +1,14 @@
 White-label HTML5 & Rich Media Production — Slicky Media
-
-Pre-tested HTML5, Dynamic Ads & Arabic Rich Media under your agency's brand — 24–72h turnaround.
-
-Slicky Media (https://services.slickymedia.com/studio-partner/?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }})
-
-Agency Studio Partner
+Subject options:
+1. White-label HTML5 & rich media overflow for {{ business_name }}
+2. Need extra banner production this month? (24–72h turnaround)
+Preheader: Pre-tested HTML5, Dynamic Ads & Arabic Rich Media under your agency's brand.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media. When client campaigns pile up, we step in as a white-label creative production bench for {{ business_name }} — delivering high-volume HTML5 and rich media builds under your brand without adding in-house headcount.
+I'm Asim, Founder at Slicky Media. When client campaigns pile up, we step in as a white-label creative production bench for {{ business_name }} — delivering high-volume HTML5 and rich media builds under your brand without adding in-house headcount.
 
 24–72h
 
@@ -53,9 +51,9 @@ https://services.slickymedia.com/?utm_medium=email&utm_source=slickymedia&utm_ca
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

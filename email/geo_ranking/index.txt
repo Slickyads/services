@@ -1,14 +1,14 @@
 GEO Ranking (Generative Engine Optimization) — Slicky Media
-
-Get {{ business_name }} cited and recommended in ChatGPT, Perplexity & Google AI Overviews.
-
-Slicky Media (https://www.slicky.media/services/ai-services/)
-
-GEO & AI Search Ranking
+Subject options:
+1. Does ChatGPT recommend {{ business_name }} in Dubai?
+2. Ranking {{ business_name }} on ChatGPT, Perplexity & Google AI
+Preheader: Generative Engine Optimization (GEO) so AI search cites your brand in its answers.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
+
+I'm Asim, Founder at Slicky Media.
 
 High-intent buyers in Dubai are no longer just scrolling Google links — they are asking ChatGPT, Perplexity, and Google AI Overviews who to hire.
 
@@ -26,15 +26,15 @@ Want to see what ChatGPT and Perplexity currently say when someone searches your
 
 Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Slicky%20Media,%20send%20me%20a%20GEO%20visibility%20check%20for%20{{ business_name }})
 
-Free AI Search visibility check (48h)
+AI Search visibility check
 
 https://www.slicky.media/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

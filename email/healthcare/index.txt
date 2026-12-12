@@ -1,16 +1,14 @@
-Dental Patient Acquisition — Slicky Media
-
-Google & Meta campaigns for dental clinics in {{ area }} — no long-term lock-in.
-
-Slicky Media (https://services.slickymedia.com/healthcare)
-
-Healthcare & Dental Growth
+Clinic Patient Acquisition — Slicky Media
+Subject options:
+1. New patient bookings for your clinic in {{ area }}
+2. Quick question about patient acquisition in {{ area }}
+Preheader: Google & Meta ads built for clinics — no lock-in contracts.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media, a Dubai-based performance agency that helps clinics across the UAE win more patient bookings.
+I'm Asim, Founder at Slicky Media, a Dubai-based performance agency that helps clinics across the UAE win more patient bookings.
 
 We run Google Ads and Meta (Instagram & Facebook) campaigns for practices in {{ area }} designed to fill chairs with high-value patient bookings — from implants and veneers to clear aligners. Best fit: clinics already spending AED 10,000+/month on ads, or ready to.
 
@@ -22,7 +20,7 @@ How we support your clinic
 
 Zero lock-in: Transparent monthly reporting, full clinic data ownership, and you're free to pause or cancel anytime.
 
-Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Asim,%20I'd%20like%20to%20see%20recent%20dental%20clinic%20campaign%20results%20for%20{{ area }})
+Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Asim,%20I'd%20like%20to%20see%20recent%20clinic%20campaign%20results%20for%20{{ area }})
 
 Ask for our recent clinic snapshot
 
@@ -33,9 +31,9 @@ https://services.slickymedia.com/healthcare
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

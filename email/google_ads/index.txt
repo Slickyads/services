@@ -1,16 +1,14 @@
 Google Ads Management & Audit — Slicky Media
-
-Senior-led Google Ads management & conversion optimization.
-
-Slicky Media (https://services.slickymedia.com/google-ads)
-
-Google Ads Performance
+Subject options:
+1. Quick Google Ads & tracking audit for {{ contact_person }}
+2. Stopping wasted Google Ads spend — quick note
+Preheader: Senior-led Google Ads management & conversion optimization, month-to-month.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media.
+I'm Asim, Founder at Slicky Media.
 
 We provide senior-level Google Ads management and conversion optimization — so your budget goes toward qualified leads, not broad-match guesswork. Best fit: businesses already spending AED 10,000+/month on ads.
 
@@ -38,9 +36,9 @@ https://services.slickymedia.com/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

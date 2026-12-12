@@ -1,16 +1,14 @@
 Media Buying & Hiring Alternative — Slicky Media
-
-Skip 6 weeks of recruiting for {{ job_title }} — senior media buying from day one.
-
-Slicky Media (https://services.slickymedia.com/google-ads)
-
-Senior Media Buying
+Subject options:
+1. Re: {{ business_name }}'s {{ job_title }} role
+2. Immediate senior media buying while you hire for {{ job_title }}
+Preheader: Skip 6 weeks of recruiting — senior media buying from day one, month-to-month.
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media. I noticed {{ business_name }} is currently hiring for a {{ job_title }}.
+I'm Asim, Founder at Slicky Media. I noticed {{ business_name }} is currently hiring for a {{ job_title }}.
 
 Rather than spending 6–8 weeks recruiting, onboarding, and carrying full-time overhead while competitors capture your leads, we can step in immediately with senior-level paid media execution.
 
@@ -43,9 +41,9 @@ https://services.slickymedia.com/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

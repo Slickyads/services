@@ -1,16 +1,14 @@
 SEO & Search Authority — Slicky Media
-
-Bilingual English & Arabic SEO + Google Maps Local 3-Pack dominance — AED 5,500/mo, no lock-in.
-
-Slicky Media (https://www.slicky.media/services/seo/)
-
-SEO & Search Authority
+Subject options:
+1. Google Maps 3-Pack & bilingual SEO for {{ business_name }}
+2. Quick organic traffic & ranking gap for {{ business_name }}
+Preheader: Bilingual English & Arabic SEO + Google Maps Local 3-Pack dominance (no lock-in).
 
 Hi {{ contact_person }},
 
 {{ cold_hook }}
 
-I'm Asim, Founder & Digital Director at Slicky Media.
+I'm Asim, Founder at Slicky Media.
 
 Most UAE businesses overpay for paid clicks because their organic footprint isn't capturing high-intent local searches. We help {{ business_name }} own Google Maps Local 3-Pack and commercial keywords in both English and Arabic.
 
@@ -36,7 +34,7 @@ Want us to send a 2-minute video showing the quickest ranking wins on {{ busines
 
 Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Slicky%20Media,%20I'd%20like%20an%20SEO%20audit%20for%20{{ business_name }})
 
-Free SEO & Maps gap audit
+SEO & Maps gap audit
 
 SEO Services & Packages:
 slicky.media/services/seo (https://www.slicky.media/services/seo/)
@@ -45,9 +43,9 @@ https://www.slicky.media/
 
 Asim Ahmed
 
-Founder & Digital Director | Slicky Media
+Founder | Slicky Media
 
 +971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
-ahmed@slicky.media
+{{sender_email}}
 
 If you'd prefer not to receive further emails from us, just reply and let us know.
