@@ -8,6 +8,8 @@ Automation Workflows
 
 Hi {{ contact_person }},
 
+{{ cold_hook }}
+
 Every hour your sales or ops team spends copying leads from ads into spreadsheets, chasing WhatsApp replies, or updating CRM statuses is pipeline lost.
 
 At Slicky Media, we build end-to-end automation workflows for {{ business_name }} so every inquiry is routed, followed up, and logged in under 10 seconds — with zero manual effort.
@@ -28,13 +30,6 @@ Tell us one manual task you want gone
 
 Automation Workflows:
 slicky.media/services/automation (https://www.slicky.media/services/automation/)
-
-Free Growth Audit:
-slicky.media (Worth AED 2,500) (https://www.slicky.media/#hero-audit-box)
-
-Social:
-Instagram (https://www.instagram.com/theslickymedia)
-LinkedIn (https://www.linkedin.com/company/slickymedia)
 
 https://www.slicky.media/
 

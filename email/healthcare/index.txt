@@ -1,40 +1,33 @@
 Dental Patient Acquisition — Slicky Media
 
-DHA-compliant Google & Meta campaigns for dental clinics in {{AREA}} — no long-term lock-in.
+Google & Meta campaigns for dental clinics in {{ area }} — no long-term lock-in.
 
 Slicky Media (https://services.slickymedia.com/healthcare)
 
 Healthcare & Dental Growth
 
-Dear {{CONTACT_PERSON}},
+Hi {{ contact_person }},
 
-I'm Asim, Founder & Digital Director at Slicky Media, a Dubai-based performance agency that works specifically with dental clinics across the UAE.
+{{ cold_hook }}
 
-We run DHA-compliant Google Ads and Meta (Instagram & Facebook) campaigns for practices in {{AREA}} designed to fill chairs with high-value patient bookings — from implants and veneers to clear aligners.
+I'm Asim, Founder & Digital Director at Slicky Media, a Dubai-based performance agency that helps clinics across the UAE win more patient bookings.
+
+We run Google Ads and Meta (Instagram & Facebook) campaigns for practices in {{ area }} designed to fill chairs with high-value patient bookings — from implants and veneers to clear aligners. Best fit: clinics already spending AED 10,000+/month on ads, or ready to.
 
 How we support your clinic
 
-✓ High-Intent Patient Ads: Search & social campaigns targeting patients actively booking in {{AREA}}
+✓ High-Intent Patient Ads: Search & social campaigns targeting patients actively booking in {{ area }}
 
 ✓ Booking-Focused Landing Pages: Quick website & WhatsApp funnel updates to convert traffic
 
-✓ In-Clinic Consultation Decks: Optional iPad-based Veeva presentation decks for treatment plans
-
 Zero lock-in: Transparent monthly reporting, full clinic data ownership, and you're free to pause or cancel anytime.
 
-Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Asim,%20I'd%20like%20to%20see%20recent%20dental%20clinic%20campaign%20results%20for%20{{AREA}})
+Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Asim,%20I'd%20like%20to%20see%20recent%20dental%20clinic%20campaign%20results%20for%20{{ area }})
 
 Ask for our recent clinic snapshot
 
 Healthcare Case Studies:
 services.slickymedia.com/healthcare (https://services.slickymedia.com/healthcare)
-
-Google Ads Services:
-slickymedia.com/google-ads (https://slickymedia.com/google-ads)
-
-Social:
-Instagram (https://www.instagram.com/slickymediaagency)
-LinkedIn (https://www.linkedin.com/company/slickymedia)
 
 https://services.slickymedia.com/healthcare
 

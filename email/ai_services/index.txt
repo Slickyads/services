@@ -8,6 +8,8 @@ AI Services & LLM Engines
 
 Hi {{ contact_person }},
 
+{{ cold_hook }}
+
 I'm Asim, Founder & Digital Director at Slicky Media in Dubai.
 
 Most businesses lose warm inquiries because no one replies in the first 5 minutes. We engineer custom AI agents and LLM engines for {{ business_name }} that qualify leads, answer bilingual Arabic & English questions, and book appointments directly into your calendar.
@@ -16,11 +18,11 @@ What we deploy for UAE teams
 
 ✓ WhatsApp & Web AI Agents: Instant 24/7 lead qualification in English & GCC Arabic
 
-✓ Private Knowledge RAG: Trained strictly on your pricing, services, and compliance rules
+✓ Private Knowledge RAG: Trained strictly on your approved pricing and services
 
 ✓ CRM & Calendar Handoff: Syncs qualified prospects straight into HubSpot, Zoho, or Google Calendar
 
-48h prototype turnaround: Send us your website or service deck and we'll show you a live AI workflow tailored to {{ business_name }}.
+Live prototype: Send us your website or service deck and we'll show you a live AI workflow tailored to {{ business_name }}.
 
 Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Slicky%20Media,%20I'd%20like%20to%20see%20an%20AI%20agent%20demo%20for%20{{ business_name }})
 
@@ -28,13 +30,6 @@ Request a live WhatsApp AI demo
 
 AI Services & LLM Engines:
 slicky.media/services/ai-services (https://www.slicky.media/services/ai-services/)
-
-Free Growth Audit:
-slicky.media (Worth AED 2,500) (https://www.slicky.media/#hero-audit-box)
-
-Social:
-Instagram (https://www.instagram.com/theslickymedia)
-LinkedIn (https://www.linkedin.com/company/slickymedia)
 
 https://www.slicky.media/
 

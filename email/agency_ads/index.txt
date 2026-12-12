@@ -8,13 +8,15 @@ Agency Studio Partner
 
 Hi {{ contact_person }},
 
+{{ cold_hook }}
+
 I'm Asim, Founder & Digital Director at Slicky Media. When client campaigns pile up, we step in as a white-label creative production bench for {{ business_name }} — delivering high-volume HTML5 and rich media builds under your brand without adding in-house headcount.
 
 24–72h
 
 Turnaround per brief
 
-100% QA
+QA Checked
 
 Ad-server spec tested
 
@@ -26,7 +28,7 @@ What we take off your team's plate
 
 ✓ Full Ad Formats: HTML5, Dynamic DCO feeds, Expandables & Programmatic resize sets
 
-✓ Zero-Rework QA: Pre-tested for Google Ads, DV360 & CM360 file-weight and click-tag specs
+✓ Pre-Flight QA: Pre-tested for Google Ads, DV360 & CM360 file-weight and click-tag specs
 
 ✓ Bilingual Execution: Native English & RTL Arabic rich media builds
 
@@ -40,19 +42,12 @@ Interactive Sample Demos (Click to Preview)
 
 Do you have any upcoming client campaigns that need extra banner production this month?
 
-Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971543599147&text=Hi%20Asim,%20saw%20your%20email%20regarding%20the%20studio%20partner%20setup%20for%20{{ business_name }})
+Chat on WhatsApp → (https://api.whatsapp.com/send?phone=971508355477&text=Hi%20Asim,%20saw%20your%20email%20regarding%20the%20studio%20partner%20setup%20for%20{{ business_name }})
 
 Quick 2-min chat or send a test brief
 
 Workflow & Capabilities:
 slickymedia.com/studio-partner (https://services.slickymedia.com/studio-partner?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }})
-
-Google Ads Services:
-slickymedia.com/google-ads (https://services.slickymedia.com/google-ads?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }})
-
-Social:
-Instagram (https://www.instagram.com/theslickymedia/?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }})
-LinkedIn (http://linkedin.com/company/slickymedia?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }})
 
 https://services.slickymedia.com/?utm_medium=email&utm_source=slickymedia&utm_campaign=studiopartner&utm_content={{ business_name }}
 
@@ -60,7 +55,7 @@ Asim Ahmed
 
 Founder & Digital Director | Slicky Media
 
-+971 54 359 9147 (https://api.whatsapp.com/send?phone=971543599147)
++971 50 835 5477 (https://api.whatsapp.com/send?phone=971508355477)
 ahmed@slicky.media
 
 If you'd prefer not to receive further emails from us, just reply and let us know.

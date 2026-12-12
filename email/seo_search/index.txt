@@ -8,13 +8,15 @@ SEO & Search Authority
 
 Hi {{ contact_person }},
 
+{{ cold_hook }}
+
 I'm Asim, Founder & Digital Director at Slicky Media.
 
 Most UAE businesses overpay for paid clicks because their organic footprint isn't capturing high-intent local searches. We help {{ business_name }} own Google Maps Local 3-Pack and commercial keywords in both English and Arabic.
 
-+420%
+3-Pack
 
-Avg. organic lift
+Local search focus
 
 30
 
@@ -28,7 +30,7 @@ No Lock-In
 
 ✓ Bilingual On-Page & Schema: Technical Core Web Vitals + English & Arabic content
 
-✓ High-DA UAE Backlinks: Clean Gulf editorial PR placements that move rankings
+✓ UAE Editorial Backlinks: Clean Gulf editorial PR placements that move rankings
 
 Want us to send a 2-minute video showing the quickest ranking wins on {{ business_name }}'s site?
 
@@ -38,13 +40,6 @@ Free SEO & Maps gap audit
 
 SEO Services & Packages:
 slicky.media/services/seo (https://www.slicky.media/services/seo/)
-
-Free Growth Audit:
-slicky.media (Worth AED 2,500) (https://www.slicky.media/#hero-audit-box)
-
-Social:
-Instagram (https://www.instagram.com/theslickymedia)
-LinkedIn (https://www.linkedin.com/company/slickymedia)
 
 https://www.slicky.media/
 
