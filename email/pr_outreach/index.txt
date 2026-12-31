@@ -1,0 +1,59 @@
+PR and backlink outreach: plain text versions
+Replace every {{ field }} before sending. One recipient per email.
+
+=== 1. Expert comment (journalists) ===
+Subject: Expert comment on {{ topic }}
+
+Hi {{ contact_person }},
+
+I saw your coverage of {{ recent_article }}.
+
+I'm Ahmed from Slicky Media, a Dubai marketing agency. If you're writing more on {{ topic }}, I can offer practical comment on {{ angle }}.
+
+Would that be useful?
+
+Thank you,
+Ahmed
+Slicky Media, Dubai
+ahmed@slickymedia.com | slickymedia.com | +971 50 835 5477
+
+Slicky Media, Emitac Building, Al Garhoud, Dubai, UAE
+Reply no and I will not follow up.
+
+=== 2. Guest article (editors) ===
+Subject: Article idea for {{ publication }}: {{ article_title }}
+
+Hi {{ contact_person }},
+
+I'd like to suggest an article for {{ publication }}: "{{ article_title }}".
+
+It would cover {{ three_points }}, written for {{ audience }}.
+
+Do you accept contributed articles, is there a fee, and can the author bio include a link?
+
+Thank you,
+Ahmed
+Slicky Media, Dubai
+ahmed@slickymedia.com | slickymedia.com | +971 50 835 5477
+
+Slicky Media, Emitac Building, Al Garhoud, Dubai, UAE
+Reply no and I will not follow up.
+
+=== 3. Website credit link (clients and partners) ===
+Subject: A credit link on {{ client_website }}
+
+Hi {{ contact_person }},
+
+I hope {{ project_name }} is going well for you.
+
+Would you be happy to add a short credit to {{ client_website }}, for example "Marketing by Slicky Media", linking to https://www.slickymedia.com?
+
+It's entirely your choice.
+
+Thank you,
+Ahmed
+Slicky Media, Dubai
+ahmed@slickymedia.com | slickymedia.com | +971 50 835 5477
+
+Slicky Media, Emitac Building, Al Garhoud, Dubai, UAE
+Reply no and I will not follow up.
